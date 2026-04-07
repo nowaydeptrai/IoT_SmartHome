@@ -1,0 +1,28 @@
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Flutter / Dart
+IoT_Smartify/.dart_tool/
+IoT_Smartify/.packages
+IoT_Smartify/.flutter-plugins
+IoT_Smartify/.flutter-plugins-dependencies
+IoT_Smartify/.metadata
+IoT_Smartify/build/
+
+# Android / Gradle
+IoT_Smartify/android/.gradle/
+IoT_Smartify/android/app/build/
+
+# Spring Boot / Maven
+iot_smarthome_backend/target/
+
+# ESP-IDF
+IoT_esp/build/
+IoT_esp/sdkconfig.old

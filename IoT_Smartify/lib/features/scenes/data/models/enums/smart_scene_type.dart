@@ -1,0 +1,4 @@
+enum SmartSceneType {
+  automation,
+  tapToRun,
+}
